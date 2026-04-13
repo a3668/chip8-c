@@ -1,0 +1,14 @@
+# macOS
+.DS_Store
+
+# Build outputs
+build/
+*.o
+chip8
+
+# Editor settings
+.vscode/
+
+# Optional debug / runtime files
+*.dSYM/
+*.log
